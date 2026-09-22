@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://t36svn.cn/sitemap.xml
